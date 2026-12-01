@@ -12,6 +12,8 @@
   
 ## Circuit Diagram:
 
+<img width="731" height="458" alt="image" src="https://github.com/user-attachments/assets/07cabe8b-a0ef-4ca8-a8e2-d5544cda6922" />
+
 
 ## Theory :
 
@@ -66,10 +68,38 @@ o	The middle point (between LDR and resistor) connects to the Arduino analog inp
 
 ## Code:
 
-
+```
+const int LEDPin=13;
+const int LDRPin=A0;
+void setup()
+{
+  Serial.begin(9600);
+  pinMode(LEDPin,OUTPUT);
+  pinMode(LDRPin,INPUT);
+}
+void loop()
+{
+  int LDRStatus=analogRead(LDRPin);
+  if(LDRStatus<=500)
+  {
+    digitalWrite(LEDPin,HIGH);
+    Serial.print("Current Light Intensity Value is -");
+    Serial.println(LDRStatus);
+  }
+  else
+  {
+    digitalWrite(LEDPin, LOW);
+    Serial.print("Current Light Intensity Value is -");
+    Serial.println(LDRStatus);
+  }
+}
+```
 
 ## Output:
- 
 
+ <img width="872" height="593" alt="image" src="https://github.com/user-attachments/assets/5e3c3ab9-ff84-48e1-a222-067c732029f2" />
+<img width="843" height="562" alt="image" src="https://github.com/user-attachments/assets/ae4bf559-3b84-4041-95b5-03cf4ddbb066" />
 
 ## Result:
+
+![Uploading image.png…]()
