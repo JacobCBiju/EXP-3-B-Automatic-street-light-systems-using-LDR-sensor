@@ -102,4 +102,4 @@ void loop()
 
 ## Result:
 
-![Uploading image.png…]()
+Thus measure the LDR Sensor using Photoresistor with Arduino UNO Board/ESP-32 using Tinker CAD has been Verified Successfully.
